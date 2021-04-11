@@ -311,9 +311,14 @@ END
 
 ```
 OASIS-16 background information, Page 1
+```
 
-                              NEW OASIS-16 ANNOUNCED
 
+
+###                               NEW OASIS-16 ANNOUNCED
+
+
+```
           Offering state-of-the-art 16-bit  power and tremendously increased
      capability, OASIS-16 has recently been announced by Phase One Systems.
 
@@ -719,9 +724,14 @@ OASIS-16 background information, Page 1
 
 ```
                  June 8, 1981
+```
 
-         ONYX SIGNS LONG TERM LICENSE AGREEMENT FOR OASIS OPERATING SYSTEM
 
+
+### ONYX SIGNS LONG TERM LICENSE AGREEMENT FOR OASIS OPERATING SYSTEM
+
+
+```
           Completing long-term  planning  negotiations,  Onyx  of San  Jose,
      California, and  Phase One Systems of Oakland, California have recently
      signed contract  agreements licensing  the installation of OASIS as  an
@@ -759,9 +769,14 @@ OASIS-16 background information, Page 1
 
 ```
                  06/15/81
+```
 
-               NEW PASCAL OPTION TO OASIS OPERATING SYSTEM ANNOUNCED
 
+
+### NEW PASCAL OPTION TO OASIS OPERATING SYSTEM ANNOUNCED
+
+
+```
           Combining the structured programming capability of Pascal with the
      power of a multi-user software system, a new Pascal option to the OASIS
      operating system has recently been released by Phase One Systems.
@@ -879,9 +894,14 @@ OASIS-16 background information, Page 1
 
 ```
                  06/15/81
+```
 
-                           OASIS NOW AVAILABLE FOR QUAY
 
+
+### OASIS NOW AVAILABLE FOR QUAY
+
+
+```
           Providing comprehensive  file management  and software development
      facilities, the  OASIS operating  system is now available for  the Quay
      900 series line of microcomputers.
@@ -916,9 +936,10 @@ OASIS-16 background information, Page 1
 
 
 
-```
-                   NEW OASIS TRAINING CLASSES TO BE STARTED SOON
+### NEW OASIS TRAINING CLASSES TO BE STARTED SOON
 
+
+```
           Responding to  a  growing  demand  for  an  increased  variety  of
      support, Phase One has recently organized a number of training sessions
      which will  provide insights  into all facets of how  to get the utmost
